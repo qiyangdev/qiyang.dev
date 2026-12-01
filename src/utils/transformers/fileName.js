@@ -37,10 +37,10 @@ export const transformerFileName = ({
 
     if (!file) return;
 
-    // Add additional margin to code block
+    // Leave space around the filename label.
     this.addClassToHast(
       node,
-      `mt-8 ${style === "v1" ? "rounded-tl-none" : ""}`
+      `mt-8 pt-4.5 ${style === "v1" ? "rounded-tl-none" : ""}`
     );
 
     // Add file name to code block
